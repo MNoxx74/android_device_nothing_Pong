@@ -1132,10 +1132,10 @@
                        0x41848000, 0xE3C88" />
 
         <!-- Expensive Rendering -->
-        <!-- GPU - min clock 285 MHz -->
+        <!-- GPU - min power level 11 (285 MHz) -->
         <Config
             Id="0x000010A5" Enable="true" Timeout="0" Target="cape"
-            Resources="0x42830000, 285" />
+            Resources="0x42804000, 11" />
 
     </PerfBoost>
 </BoostConfigs>
